@@ -1,0 +1,20 @@
+Weatherdesk source
+
+Go 1.24 or newer. Only standard-library packages are used. The bundled Windows
+resource files contain the application icon and the Windows manifest.
+
+Open PowerShell in this folder. For an Intel or AMD Windows build, run:
+
+  $env:GOOS = 'windows'
+  $env:GOARCH = 'amd64'
+  $env:CGO_ENABLED = '0'
+  go build -buildvcs=false -trimpath -ldflags="-H=windowsgui -s -w" -o Weatherdesk.exe .
+
+Use GOARCH='arm64' and change the output name for an ARM64 build.
+
+For unit tests, use the host's default GOOS and GOARCH:
+
+  go test -buildvcs=false .
+
+In a fresh PowerShell session, set $env:WEATHERDESK_LIVE_TEST = '1' before
+running go test to also check the Kitchener city lookup and live weather feed.

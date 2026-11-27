@@ -1,0 +1,74 @@
+WEATHERDESK 1.3 FOR WINDOWS
+
+1. Exit any older copy from its tray menu or with Exit app in Settings.
+2. Extract this ZIP with Windows' Extract All option.
+3. Open Weatherdesk.exe on a Windows 10 or 11 PC with Intel or AMD.
+   If Settings > System > About lists ARM-based, run Weatherdesk-ARM64.exe.
+4. To use live weather, search for your city, pick the result, and select
+   Use this city. Leave the effects dropdown on Live weather (automatic).
+   Your existing city and settings carry over from earlier versions.
+
+Closing Settings keeps the weather running. Open Weatherdesk from the
+notification area near the clock (check the hidden icons arrow), or run
+the same EXE again to open Settings. The tray menu offers pause, refresh,
+Send plow, and exit. The app runs without installation or administrator rights.
+
+STEER THE WEATHER WITH YOUR MOUSE
+
+Select Preview: Heavy snow, Preview: Autumn leaves, or Preview: Thunderstorm
+and sweep your mouse left, right, up or down. Snowflakes, leaves, rain, hail,
+and gusts follow your movement on the screen with the pointer. When you stop,
+the particles gradually return to their regular drift. This works in live
+weather too. Weather follows cursor is on by default. Uncheck it in Settings
+to turn the feature off.
+
+BUILD A SNOWMAN
+
+1. Select Preview: Heavy snow, or use the shortcut during live snowfall.
+2. Point at a flake or a pile near a window, desktop icon, or the taskbar.
+   Press Ctrl+Alt+S. A snowball appears beside the pointer when you scoop.
+3. Move anywhere on the screen and press Ctrl+Alt+S again to place it.
+4. Scoop and place two more balls near the first one. They snap into a stack,
+   and the third turns it into a snowman.
+5. Ctrl+Alt+X cancels a held ball or removes the snowman section you point at.
+   A finished snowman slowly melts. Settings controls visiting snowmen
+   and the snowballs they throw.
+
+WINTER AND AUTUMN
+
+- Light snow, heavy snow, flurries, showers, grains, and mixed rain and snow
+  are available. Snow and autumn leaves collect on exposed window edges,
+  desktop icons where Windows exposes their positions, and the taskbar ledge.
+- Move a window far enough, shake it left and right, or close it to spill its
+  pile. While it snows, icicles can grow under idle windows and break when moved.
+- Hold Ctrl+Alt+D while moving the pointer through a pile to sweep it aside.
+  Move quickly to scatter it. Desktop clicks continue to go through the weather.
+- Send plow from Settings or the tray to clear the taskbar ledge. The automatic
+  plow, icicles, desktop icon piles, and snowman visits each have a setting.
+- Preview: Autumn leaves works year-round. Live seasonal leaves appear in dry
+  fall weather from September to November north of the equator and March to
+  May south of it. Stronger winds bring more leaves.
+- Snow and autumn previews run for 3 minutes. Other previews run for 45 seconds.
+  Choose Live weather (automatic) whenever you want to return early.
+
+THUNDERSTORMS
+
+Select Preview: Thunderstorm or Preview: Heavy thunderstorm. Storm mode darkens
+the desktop and shows heavy diagonal rain, stronger wind gusts, and bright
+branching lightning that lights the screen. Rain and wind are emphasized for
+the storm effect. Hail appears when reported. Uncheck Lightning effects to
+turn off both the bolts and flashes while keeping the rest of the storm.
+
+WEATHER DATA
+
+Weatherdesk follows the documented Open-Meteo weather codes. It requests new
+data every five minutes, on wake, or when you press Refresh weather. Conditions
+on your street can differ from model estimates. If the feed is unavailable,
+Weatherdesk retries every minute and uses the last reading for up to an hour.
+Previews work offline.
+
+City search sends your search text to Open-Meteo. Weather requests send your
+chosen city's coordinates. Weatherdesk saves the selected city and effect
+settings in %APPDATA%\Weatherdesk\preferences.json.
+
+Source code and tests are under Source. See BUILD.txt for build commands.
